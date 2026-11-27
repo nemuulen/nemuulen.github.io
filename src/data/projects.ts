@@ -26,35 +26,35 @@ export const projects: Project[] = [
     id: "radikal",
     title: "RADIKAL",
     description:
-      "Gamified, AI-powered React Native/Supabase app that turns Chinese character memorization into creative play through personalized learning, radical construction, and AI-generated stories. Seed funded with ¥15,000 CNY, used by 200+ learners, and iterated through research with 120+ students.",
+      "Gamified, AI-powered React/Supabase iPhone and web app that turns Chinese character memorization into creative play through personalized learning, radical construction, and AI-generated stories. Backed by ¥15,000 in seed funding and a ¥20,000 research grant, tested by 200+ beta testers, iterated through usability testing with 120+ students, and now live on the iOS App Store and the web.",
     category: "app",
     tags: [
-      "React Native",
+      "React",
       "Supabase",
       "AI Integration",
       "UI/UX",
       "User research",
     ],
     image:
-      "/images/projects/radikal.png",
+      "/images/projects/radikal-cover.webp",
     featured: true,
     timeline: "Apr 2025 - Present",
-    funding: "¥15,000 CNY Seed Funding",
+    funding: "¥15,000 Seed Funding + ¥20,000 Research Grant",
   },
   {
     id: "wavezz",
     title: "Wavezz",
     description:
-      "Community building and wellbeing initiative developed as a Millennium Fellow after selection from 60,000+ applicants worldwide through UN Academic Impact and the Millennium Campus Network.",
+      "Community habit-formation platform and capstone project: two-week Waves you log with a photo a day, alone or with friends. A web app and a native SwiftUI iPhone app on TestFlight, built as a Millennium Fellow (one of 4,000+ selected from 60,000+ applicants).",
     category: "app",
     tags: [
       "Figma",
       "UI/UX Design",
       "Social Impact",
-      "Community Building",
-      "Web design",
+      "SwiftUI",
+      "Supabase",
     ],
-    image: "/images/projects/wavezz.png",
+    image: "/images/projects/wavezz-cover.webp",
     featured: true,
     timeline: "Aug 2025 - Present",
     award: "UN Millennium Fellowship",
@@ -205,7 +205,7 @@ export const projects: Project[] = [
       "Physical Computing",
     ],
     image: "/images/projects/infosci201-final.png",
-    featured: false,
+    featured: true,
     timeline: "INFOSCI201",
   },
   {
@@ -223,8 +223,6 @@ export const projects: Project[] = [
       "Prompt Engineering",
     ],
     image: "/images/projects/cs311_multiclient_chatroom.png",
-    githubUrl:
-      "https://github.com/kyotoo33/CS311-Multi-client-chatroom-with-LLM-TCP",
     featured: false,
     timeline: "Spring 2026",
   },
@@ -232,7 +230,7 @@ export const projects: Project[] = [
     id: "upick",
     title: "Upick",
     description:
-      "Local recommendation platform for Mongolia inspired by the need for authentic, organic reviews. Co-founded and led product vision, architecture, UX, and technical requirements from qualitative user research.",
+      "Mongolia-first discovery app for restaurants, cafes, salons, camps and events: community reviews, a stamp passport with loyalty coupons, an AI concierge, and dashboards for businesses and the U-Pick team.",
     category: "app",
     tags: [
       "Product Architecture",
@@ -241,8 +239,8 @@ export const projects: Project[] = [
       "Product Design",
       "UI/UX Design",
     ],
-    githubUrl: "https://github.com/nemuulen/upick",
-    featured: true,
+    image: "/images/projects/upick-cover.webp",
+    featured: false,
     timeline: "Aug 2026 - Present",
   },
   {

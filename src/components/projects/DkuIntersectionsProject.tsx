@@ -27,15 +27,15 @@ export function DkuIntersectionsProject({ onBack }: DkuIntersectionsProjectProps
           <div>
             <ul style={{ listStyleType: "disc" }}>
               <li>
-                Developed and maintained the club website in WordPress, updating 20+ pages with
-                student articles and multimedia content
+                Developed and maintained the journal website in WordPress, publishing 30+ student
+                articles and multimedia content
               </li>
               <li>Redesigned and debugged the site layout for consistency across devices</li>
               <li>
-                Organised campus-wide showcases to attract new writers and grow readership
+                Organised 6 campus-wide showcases to attract new writers and grow readership
               </li>
               <li>
-                Designed promotional posters and digital content in Canva and Adobe Illustrator,
+                Designed 30+ promotional posters and digital content in Canva and Adobe Illustrator,
                 aligned to university brand guidelines
               </li>
             </ul>

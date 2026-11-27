@@ -248,6 +248,13 @@ export function About({ onViewProject }: AboutProps) {
               </div>
             </div>
 
+            {education.capstone && (
+              <div className="pt-3 border-t border-[#E2E8F0] mb-3">
+                <p className="text-xs font-semibold text-[#94A3B8] mb-2">Capstone Project</p>
+                <p className="text-sm text-[#475569]">{education.capstone}</p>
+              </div>
+            )}
+
             <div className="pt-3 border-t border-[#E2E8F0] mb-3">
               <p className="text-xs font-semibold text-[#94A3B8] mb-2">Relevant Coursework</p>
               <p className="text-sm text-[#475569]">
@@ -527,6 +534,7 @@ export function About({ onViewProject }: AboutProps) {
             {[
               { category: 'Programming', skills: personalInfo.skills.programming },
               { category: 'Tools & Technologies', skills: personalInfo.skills.tools },
+              { category: 'Research', skills: personalInfo.skills.research },
               { category: 'Design & Media', skills: personalInfo.skills.design },
               { category: 'Languages', skills: personalInfo.skills.languages },
               { category: 'Soft Skills', skills: personalInfo.skills.soft },

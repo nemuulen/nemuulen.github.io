@@ -32,7 +32,7 @@ export function Hero({
   const imgClasses = "w-full h-full object-cover object-center";
 
   return (
-    <section className="min-h-screen flex items-center pt-12 pb-6 px-6 lg:px-12 bg-white">
+    <section className="min-h-screen flex items-center pb-6 px-6 lg:px-12 bg-white" style={{ paddingTop: "6rem" }}>
       <div className="max-w-7xl mx-auto w-full">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 items-center">
           {/* Content - Left side */}

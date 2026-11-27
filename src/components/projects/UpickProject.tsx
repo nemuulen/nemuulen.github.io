@@ -12,11 +12,12 @@ export function UpickProject({ onBack }: UpickProjectProps) {
   const projectData: ProjectDetailData = {
     title: "Upick",
     subtitle: "Pin. Identify. Comment. Know.",
-    tags: ["React", "Vite", "Supabase", "Product Design", "UI/UX Design"],
+    coverImage: "/images/projects/upick-cover.webp",
+    tags: ["React", "Vite", "Supabase", "Product Design", "UI/UX Design", "Design Systems"],
     timeline: "Aug 2026 - Present",
 
     overview:
-      "Upick is a local recommendation platform for Mongolia inspired by the need for authentic, organic reviews. It helps people discover restaurants, cafes, spas, entertainment venues, and camps/getaways through community reviews, saved places, badges, and verified business info. Co-founded and led product vision, architecture, user experience, and technical requirements from qualitative user research.",
+      "Upick is a local recommendation platform for Mongolia inspired by the need for authentic, organic reviews. It helps people discover restaurants, cafes, salons, nightlife, events, and camps/getaways through community reviews, a stamp passport with loyalty coupons, an AI concierge, and verified business info, in Mongolian and English. Co-founded and led product vision, architecture, user experience, and technical requirements from qualitative user research.",
 
     sections: [
       {
@@ -35,11 +36,12 @@ export function UpickProject({ onBack }: UpickProjectProps) {
         content: (
           <div>
             <ul style={{ listStyleType: "disc" }}>
-              <li>Home feed with category grid, featured places, deals, posts, and recommendations</li>
-              <li>Search with mobile-friendly category, price, district, and specialty filters</li>
-              <li>Map tab with compact filters and place previews</li>
-              <li>Business detail pages with photos, ratings, category-specific score breakdowns, and reviews</li>
-              <li>Anonymous commenting with visible badges, and event registration with confirmation flows</li>
+              <li>An editorial home: search, category tiles, a rotating "This week's special", events, deal coupons and a top 5</li>
+              <li>Personal recommendations, a map with place previews, and search by category, price, district and specialty</li>
+              <li><strong>Passport</strong> - check in to collect stamps, keep weekly streaks and monthly challenges, and earn 13 collectible awards</li>
+              <li><strong>Coupons</strong> - NFC stamp cards (buy 5, get the 6th free) that update live across devices</li>
+              <li><strong>AI Туслах</strong> - a concierge that suggests places through an LLM, falling back to local rules when it is offline or rate limited</li>
+              <li>Named lists and shareable plan links, a three-step quick review, "add to calendar" for events, and anonymous reviews that still show the reviewer's badge</li>
             </ul>
           </div>
         ),
@@ -48,9 +50,34 @@ export function UpickProject({ onBack }: UpickProjectProps) {
         title: "Business Tools",
         content: (
           <p>
-            A dedicated business admin experience covering overview analytics, public profile editing, event
-            posting, review management with verified-owner replies, activity history, and plan-based account
-            settings.
+            A business dashboard covering overview analytics, public profile editing, event posting,
+            review management with verified-owner replies, loyalty stamp-card settings and voucher
+            confirmation, and plan-based settings. Through U-Pick Connect, a business can ask to be
+            verified, change plan or ask for help, and follow each request's status and reply.
+          </p>
+        ),
+      },
+      {
+        title: "Owner Console",
+        content: (
+          <p>
+            The U-Pick team runs the platform from an owner console that shares the same workspace
+            design as the business dashboard: a queue of what is waiting on a decision, registration
+            and business requests answered and applied in one step, editing and verifying any
+            business, managing users and roles, user reports and data-deletion requests, and review
+            moderation.
+          </p>
+        ),
+      },
+      {
+        title: "Editorial Design",
+        content: (
+          <p>
+            The October 2026 redesign turned the app into a magazine: every page opens with a ruled
+            heading in a serif face, lists use hairline rows instead of boxed cards, and colour carries
+            meaning - orange for something you can act on, blue for information. The consumer app,
+            business dashboard and owner console share one design system, with full light and dark
+            themes and no emoji anywhere.
           </p>
         ),
       },
@@ -87,8 +114,8 @@ export function UpickProject({ onBack }: UpickProjectProps) {
         content: (
           <div>
             <ul style={{ listStyleType: "disc" }}>
-              <li>Frontend: Vite + React web app</li>
-              <li>Backend: Supabase (auth, database, storage)</li>
+              <li>Frontend: Vite + React web app, with Leaflet maps and View Transitions between cards and place pages</li>
+              <li>Backend: Supabase (auth, database, storage, Realtime for live passports, and an Edge Function for the AI concierge that keeps the model key server-side)</li>
               <li>Data seeding: Python scraper for initial place data</li>
               <li>Design: custom design system, tokens and UI kit built in Figma</li>
               <li>Auth: email/password with verification, password reset and strength requirements</li>
@@ -101,9 +128,9 @@ export function UpickProject({ onBack }: UpickProjectProps) {
         title: "Current Status",
         content: (
           <p>
-            The app is a functional prototype with both the consumer and business experiences built
-            out, including settings, legal pages, and account-deletion flows needed for app store
-            review. Production launch still requires completing backend service-role work for final
+            The app is a functional prototype with the consumer app, business dashboard and owner
+            console built out, a full demo mode for each role, and the settings, legal pages, and
+            account-deletion flows needed for app store review. Production launch still requires completing backend service-role work for final
             account deletion and moderation operations. Delivery, in-app payments, a full booking
             engine, and an AI recommendation engine are deliberately out of scope for the MVP.
           </p>
@@ -111,13 +138,14 @@ export function UpickProject({ onBack }: UpickProjectProps) {
       },
     ],
 
-    links: [
-      {
-        label: "GitHub Repository",
-        url: "https://github.com/nemuulen/upick",
-      },
-    ],
+    links: [],
     documents: [],
+    screens: [
+      "/images/projects/upick-home.webp",
+      "/images/projects/upick-recommended.webp",
+      "/images/projects/upick-passport.webp",
+      "/images/projects/upick-profile.webp",
+    ],
     gallery: [],
   };
 

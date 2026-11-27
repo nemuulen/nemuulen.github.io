@@ -11,8 +11,6 @@ import {
   volunteerWork,
   workExperience,
 } from "../data/personal";
-import { Garden } from "./garden/Garden";
-import { useGarden } from "./garden/useGarden";
 import "./NotAnActualAi.css";
 
 interface NotAnActualAiProps {
@@ -184,8 +182,6 @@ export function NotAnActualAi({ onViewProject }: NotAnActualAiProps) {
   const [lastAsked, setLastAsked] = useState("");
   const [answer, setAnswer] = useState<Answer>({ kind: "idle" });
   const [matches, setMatches] = useState<SearchRecord[]>([]);
-  const [gardenStatus, setGardenStatus] = useState("");
-  const { flowers, plant, reset } = useGarden();
 
   const runSearch = (nextQuery = query) => {
     const trimmed = nextQuery.trim();
@@ -196,9 +192,6 @@ export function NotAnActualAi({ onViewProject }: NotAnActualAiProps) {
     }
 
     setLastAsked(trimmed.toLowerCase());
-    const flower = plant(trimmed);
-    const planted = flowers.length + 1;
-    setGardenStatus(`A ${flower.color} ${flower.species} bloomed. ${planted} flower${planted === 1 ? "" : "s"} so far.`);
 
     const { ranked, matchedOn } = search(trimmed);
     setMatches(ranked);
@@ -323,7 +316,6 @@ export function NotAnActualAi({ onViewProject }: NotAnActualAiProps) {
         )}
       </div>
 
-      <Garden flowers={flowers} status={gardenStatus} onReset={reset} />
     </motion.section>
   );
 }

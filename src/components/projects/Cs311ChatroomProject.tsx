@@ -92,12 +92,7 @@ export function Cs311ChatroomProject({ onBack }: Cs311ChatroomProjectProps) {
       },
     ],
 
-    links: [
-      {
-        label: "GitHub Repository",
-        url: "https://github.com/kyotoo33/CS311-Multi-client-chatroom-with-LLM-TCP",
-      },
-    ],
+    links: [],
 
     documents: [
       {

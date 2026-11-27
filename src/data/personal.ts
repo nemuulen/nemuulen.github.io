@@ -10,10 +10,11 @@ export const personalInfo = {
   github: 'https://github.com/nemuulen',
   linkedin: 'https://www.linkedin.com/in/nemuulen-togtbaatar-321448300/',
   skills: {
-    programming: ['Python', 'Java', 'C++', 'HTML', 'JavaScript', 'C#', 'CSS'],
-    tools: ['React Native', 'Supabase', 'GitHub', 'WordPress', 'Power BI', 'Arduino', 'Unity'],
-    design: ['Adobe Illustrator', 'Adobe Premiere Pro', 'Figma', 'Canva', '3D Design', 'UI/UX Design'],
-    languages: ['English (Proficient)', 'Mandarin Chinese (Upper-Intermediate)', 'Mongolian (Native)'],
+    programming: ['Python', 'Java', 'C++', 'C#', 'JavaScript', 'TypeScript', 'HTML/CSS', 'SQL'],
+    tools: ['React Native', 'Supabase (PostgreSQL)', 'REST APIs', 'LLM Prompt Engineering', 'Git/GitHub', 'Power BI', 'Unity', 'Arduino', 'WordPress'],
+    research: ['User Interviews', 'Usability Testing', 'Mixed-Methods Analysis', 'Competitive Analysis', 'Human-Subjects Research Protocols'],
+    design: ['Figma', 'Adobe Illustrator', 'Adobe Premiere Pro', 'Canva', '3D Design', 'UI/UX Design'],
+    languages: ['English (Fluent)', 'Mandarin Chinese (Upper-Intermediate)', 'Mongolian (Native)'],
     soft: ['Time Management', 'Responsibility', 'Leadership', 'Teamwork', 'Growth Mindset', 'Teaching']
   },
   interests: ['Calligraphy', 'Cooking', 'Photography', 'Volleyball', 'Traveling']
@@ -23,8 +24,9 @@ export const education = {
   institution: 'Duke Kunshan University (DKU) & Duke University',
   degree: 'Dual Degree: B.S. in Computation & Design (DKU) and B.A. in Interdisciplinary Studies (Duke University)',
   track: 'Computer Science Track',
-  location: 'Kunshan, Jiangsu, China',
+  location: 'Kunshan, China & Durham, USA',
   timeline: 'Expected May 2027',
+  capstone: 'Wavezz: A User-Centered Approach to a Multi-Themed, Community-Driven Habit Formation Platform',
   gpa: '3.65/4.0',
   coursework: [
     'Introduction to Programming and Data Structures',
@@ -48,9 +50,8 @@ export const workExperience = [
     timeline: 'Aug 2026 - Present',
     projectId: 'radikal',
     responsibilities: [
-      'Conduct a mixed-methods study evaluating RADIKAL, an AI-powered Chinese character learning platform, with DKU students in 100- and 200-level Chinese courses',
-      'Design and administer pre/post-tests, surveys, reflection journals, and interviews to assess learning outcomes, engagement, and student experience',
-      'Synthesize quantitative pre/post-test metrics, survey responses, and user interview data to translate findings into product improvements'
+      'Conduct a mixed-methods study of RADIKAL with 36 students in 200-level Chinese courses, testing how AI personalization and gamification fit into classroom instruction and studying student perception',
+      'Synthesize pre/post-test scores, surveys, and interviews into product requirements for the next release and for the research report'
     ]
   },
   {
@@ -58,10 +59,10 @@ export const workExperience = [
     company: 'EduNomad LLC',
     externalUrl: 'https://edunomad.mn',
     location: 'Ulaanbaatar, Mongolia (Remote)',
-    timeline: 'Jul 2025 - Present',
+    timeline: 'Oct 2025 - Present',
     responsibilities: [
-      'Architected core operational frameworks, tracking systems, and counseling roadmaps for 5 counselors and 30+ students, standardizing reporting workflows and accelerating program execution',
-      'Guided 30+ students 1-on-1 through university selection, application essays, and personalized admissions strategy for international bachelor\'s programs'
+      'Build and maintain the operating framework for a 5-counselor team serving 30+ students: progress tracking, standardized reporting workflows, and counseling roadmaps',
+      'Advise 20+ students one-on-one on university selection, application essays, and admissions strategy for international bachelor\'s programs in various countries'
     ]
   },
   {
@@ -82,8 +83,8 @@ export const workExperience = [
     location: 'Kunshan, China (Onsite)',
     timeline: 'Jun 2025 - May 2026',
     responsibilities: [
-      'Collected 100+ rows of qualitative data on student-generated AI multimedia content',
-      'Evaluated student perceptions of AI\'s impact on human creativity and authorship'
+      'Collected and coded 100+ qualitative entries on student-generated AI multimedia content',
+      'Studied student perceptions of AI\'s effect on creativity and authorship'
     ]
   },
   {
@@ -94,18 +95,18 @@ export const workExperience = [
     timeline: 'Jun 2024 - Jul 2024',
     projectId: 'viral-campaign',
     responsibilities: [
-      'Produced 4 short product advertisements, company introduction reels, and a YouTube video for major Mongolian corporations using Adobe Premiere Pro',
-      'Assisted in brainstorming and drafting marketing campaign proposals for major projects'
+      'Produced 4 product ads, company reels, and a YouTube video for APU Company, Maks Group, and UNICEF Mongolia using Adobe Premiere Pro',
+      'Drafted marketing campaign proposals for client pitches'
     ]
   },
   {
-    position: 'Student Website Developer & Graphic Designer',
-    company: 'DKU Intersections Club',
+    position: 'Website Developer',
+    company: 'DKU Intersections Journal',
     location: 'Kunshan, China (Onsite)',
     timeline: 'Aug 2024 - Dec 2025',
     projectId: 'dku-intersections',
     responsibilities: [
-      'Developed and maintained the journal website using WordPress, uploading 30+ student articles',
+      'Maintained the journal\'s WordPress site with 30+ student articles',
       'Organized 6 campus-wide showcases to attract writers and readers',
       'Designed 30+ promotional posters and digital content using Canva and Adobe Illustrator'
     ]
@@ -116,8 +117,8 @@ export const workExperience = [
     location: 'Ulaanbaatar, Mongolia (Onsite)',
     timeline: 'Jun 2022 - Jul 2025',
     responsibilities: [
-      'Taught high-school-level mathematics to nearly 150 middle school students for exam preparation',
-      'Proctored 10+ monthly public mock exams with over 100 students each time',
+      'Taught exam-prep mathematics to about 150 students',
+      'Proctored and graded 10+ monthly mock exams with 100+ students each time',
       'Assisted in marketing and student acquisition through structured phone outreach to prospective families'
     ]
   },
@@ -137,13 +138,13 @@ export const workExperience = [
 export const ventures = [
   {
     organization: 'RADIKAL: AI-Powered Chinese Character Learning App',
-    position: 'Co-founder',
+    position: 'Co-founder & Lead Developer',
     timeline: 'Apr 2025 - Present',
     projectId: 'radikal',
     achievements: [
-      'Secured ¥15,000 CNY in seed funding through competitive pitch presentation',
-      'Designed a cross-platform React Native/Supabase app featuring AI-personalized learning methods and gamified learning features, reaching 200+ users',
-      'Conducted iterative user research and usability testing across 120+ students to optimize feature design, UI/UX, and user engagement'
+      'Secured ¥15,000 in seed funding and a ¥20,000 research grant; grew to 200+ beta testers, then launched on the iOS App Store (50+ downloads) and the web',
+      'Architect and engineer the full stack: React/Vite front end and Capacitor iPhone app; Supabase (PostgreSQL) schema, ETL pipeline, REST API, and LLM prompt engineering for AI mnemonic stories covering 9,395 characters across HSK 1 to 9',
+      'Conduct iterative usability testing with 120+ students across DKU and other Sino-foreign universities, using findings to prioritize features and redesign core learning flows'
     ]
   },
   {
@@ -152,9 +153,10 @@ export const ventures = [
     timeline: 'Aug 2025 - Present',
     projectId: 'wavezz',
     achievements: [
-      'Selected as Millennium Fellow from 60,000+ applicants worldwide through United Nations Academic Impact and Millennium Campus Network',
-      'Completed 10 leadership sessions on project management, budgeting, and strategic goal setting',
-      'Used problem-discovery research and market analysis to translate student pain points into early product directions'
+      'Selected as a Millennium Fellow (UN Academic Impact and Millennium Campus Network), one of 4,000+ chosen from 60,000+ applicants; building Wavezz as a capstone with ¥3,000 in university funding',
+      'Ran discovery through 30 user interviews, a competitive analysis of 15 habit and productivity apps, and a 20-article literature review; translated pain points into 6 core features built as a website and a native iOS app on TestFlight',
+      'Authored the human-subjects (IRB) protocol for a three-phase study (interviews, prototype usability testing, one-week beta) with anonymized participant codes and secure data handling',
+      'Completed 10 leadership sessions on project management, budgeting, and strategic goal setting'
     ]
   },
   {
@@ -183,12 +185,12 @@ export const ventures = [
 export const leadership = [
   {
     organization: 'DKU Computer Science Club',
-    position: 'Creative/Marketing Team Member',
+    position: 'Creative Team Member',
     externalUrl: 'https://hackdku.dkucs.com/',
     location: 'Kunshan, China',
     timeline: 'Feb 2026 - May 2026',
     achievements: [
-      'Assisted in organizing and planning HackDKU 2026, a 7-day campuswide hackathon',
+      'Assisted in planning HackDKU 2026, a 7-day campus hackathon with sponsors Lovable and Featherless',
       'Designed merchandise, posters, and video content via Canva, Figma, and CapCut'
     ]
   },
@@ -199,8 +201,8 @@ export const leadership = [
     location: 'Kunshan, China',
     timeline: 'Aug 2024 - May 2025',
     achievements: [
-      'Organized 8 monthly cultural events with 50+ participants each to promote Mongolian heritage',
-      'Collaborated with clubs to facilitate major campus events'
+      'Led 8 monthly cultural events with 50+ participants each to promote Mongolian heritage',
+      'Co-hosted major campus events with other clubs'
     ]
   },
   {
@@ -231,8 +233,8 @@ export const volunteerWork = [
     location: 'Kunshan, China',
     timeline: 'Dec 2023 - Present',
     achievements: [
-      'Guided over 60 prospective international students about admissions and onboarding',
-      'Organized 5 online and in-person meetings with incoming Mongolian freshmen to promote DKU'
+      'Advise 60+ prospective international students on admissions and onboarding',
+      'Organized 5 onboarding sessions for incoming freshmen'
     ]
   },
   {
@@ -249,7 +251,16 @@ export const volunteerWork = [
 
 export const awards = [
   {
-    title: '2nd Prize, DKU Hackathon',
+    title: 'Millennium Fellow, Class of 2025',
+    organization: 'United Nations Academic Impact & Millennium Campus Network',
+    externalUrl: 'https://www.millenniumfellows.org/fellow/2025/dku/nemuulen-togtbaatar',
+    year: '2025',
+    placement: 'Fellow',
+    projectId: 'wavezz',
+    description: 'Selected as one of 4,000+ fellows from 60,000+ applicants worldwide; built Wavezz through the fellowship.'
+  },
+  {
+    title: '2nd Prize, DKU Hackathon 2024',
     organization: 'DKU Hackathon',
     year: 'Jan 2024',
     placement: '2nd Place',
@@ -275,10 +286,13 @@ export const certificates = [
     projectId: 'wayfair-externship'
   },
   {
-    title: 'Millennium Fellow',
-    organization: 'United Nations Academic Impact & Millennium Campus Network (Wavezz, formerly Challo)',
-    externalUrl: 'https://www.millenniumfellows.org/fellow/2025/dku/nemuulen-togtbaatar',
-    year: 'Jan 2026',
-    projectId: 'wavezz'
+    title: 'Machine Learning Foundations for Product Managers',
+    organization: 'Duke University via Coursera',
+    year: 'Oct 2026'
+  },
+  {
+    title: 'Managing Machine Learning Projects',
+    organization: 'Duke University via Coursera',
+    year: 'Oct 2026'
   }
 ];

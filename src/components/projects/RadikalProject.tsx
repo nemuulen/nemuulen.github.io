@@ -15,10 +15,10 @@ export function RadikalProject({ onBack }: RadikalProjectProps) {
   const projectData: ProjectDetailData = {
     title: "RADIKAL",
     subtitle: "AI-Powered Chinese Character Learning App",
-    coverImage: "/images/projects/radikal.png",
+    coverImage: "/images/projects/radikal-cover.webp",
     tags: [
-      "React Native",
-      "Expo",
+      "React",
+      "Capacitor (iOS)",
       "Supabase",
       "AI Integration",
       "Figma",
@@ -26,10 +26,10 @@ export function RadikalProject({ onBack }: RadikalProjectProps) {
       "User Research",
     ],
     timeline: "Apr 2025 - Present",
-    funding: "¥15,000 CNY Seed Funding",
+    funding: "¥15,000 Seed Funding + ¥20,000 Research Grant",
 
     overview:
-      "RADIKAL (formerly Chinese Radical Lab) is a gamified, AI-powered mobile application that tackles one of the hardest parts of learning Mandarin: memorising characters. Where existing platforms lock learners into rigid curricula, RADIKAL lets them import vocabulary from any source and build memory through interactive character construction, personalised associations, and AI-generated stories. Built by Team Wision under DKU's Dii entrepreneurship programme (project code IE169), it is co-founded with Bilguun Dugarsuren, where I serve as team leader, developer, and lead on data collection and communications. The product has reached 200+ users and has been iterated through usability research with 120+ students.",
+      "RADIKAL (formerly Chinese Radical Lab) is a gamified, AI-powered mobile application that tackles one of the hardest parts of learning Mandarin: memorising characters. Where existing platforms lock learners into rigid curricula, RADIKAL lets them import vocabulary from any source and build memory through interactive character construction, personalised associations, and AI-generated stories. Built by Team Wision under DKU's Dii entrepreneurship programme (project code IE169), it is co-founded with Bilguun Dugarsuren, where I serve as team leader, developer, and lead on data collection and communications. Backed by ¥15,000 in seed funding and a ¥20,000 research grant, the product grew to 200+ beta testers, was iterated through usability testing with 120+ students across DKU and other Sino-foreign universities, and has launched on the iOS App Store (50+ downloads) and the web.",
 
     sections: [
       {
@@ -178,17 +178,21 @@ export function RadikalProject({ onBack }: RadikalProjectProps) {
         content: (
           <div>
             <ul style={{ listStyleType: "disc" }}>
-              <li><strong>Frontend:</strong> React 18 + Vite 6 with Tailwind CSS and Shadcn/Radix UI</li>
-              <li><strong>Backend:</strong> Supabase for PostgreSQL, Edge Functions, auth, storage and realtime features</li>
-              <li><strong>Mobile:</strong> Capacitor iOS/Android shell, with iOS distributed through TestFlight and App Store submission in progress</li>
-              <li><strong>AI:</strong> Kimi/Moonshot API through a Supabase Edge Function for short, radical-grounded mnemonic story generation</li>
+              <li><strong>Frontend:</strong> React 18, React Router 7 and Vite 6 with Tailwind CSS and Shadcn/Radix UI; React Query cached to IndexedDB so the app opens fast on slow networks</li>
+              <li><strong>Backend:</strong> Supabase for PostgreSQL with row-level security, Edge Functions, auth, storage and scheduled jobs; rewards, streaks and prices are decided on the server, never in the browser</li>
+              <li><strong>Mobile:</strong> Capacitor 8 iPhone app, version 2.1 on the App Store (50+ downloads), with Apple In-App Purchase token packs verified on the server</li>
+              <li><strong>AI:</strong> Kimi/Moonshot API through a Supabase Edge Function for short, radical-grounded mnemonic stories, covering 9,395 characters across HSK 1 to 9</li>
               <li>
-                <strong>Dataset:</strong> 18,958 rows covering 4,953 characters, 9,424 words, 4,581
-                unclassified entries and 218 radicals, sourced from Unihan, CC-CEDICT, Make Me a
+                <strong>Dictionary:</strong> 18,947 characters across HSK 1 to 9, with pinyin, meanings,
+                radical breakdowns, stroke counts and audio, built from Unihan, CC-CEDICT, Make Me a
                 Hanzi and ivankra/hsk30
               </li>
               <li>
-                <strong>Web distribution:</strong> Radikal.one on Netlify as a PWA-capable single-page app
+                <strong>Engagement:</strong> an opt-in 8 pm "Radikal Daily" notification on iOS and a
+                weekly recap email, "The Radikal Weekly"
+              </li>
+              <li>
+                <strong>Web:</strong> radikal.one on Cloudflare Workers, deployed on every push after CI checks
               </li>
             </ul>
           </div>
@@ -199,16 +203,25 @@ export function RadikalProject({ onBack }: RadikalProjectProps) {
         content: (
           <div>
             <p className="mb-3">
-              The final report defines six learning modes, each aimed at a distinct cognitive skill:
+              Version 2 brings the learning modes from the final report together with new games and
+              classroom tools:
             </p>
             <ul style={{ listStyleType: "disc" }}>
               <li><strong>Guess the Hanzi</strong> - quiz from mnemonic or definition to character</li>
-              <li><strong>HanziLab</strong> - assemble radicals to construct real characters</li>
-              <li><strong>Class Mode</strong> - teacher-managed decks and student progress tracking</li>
+              <li><strong>Hanzi Lab</strong> - assemble radicals into real characters, in Guided or Free mode; trays only offer radicals that combine</li>
+              <li><strong>Test Yourself</strong> - flashcards, 4-choice quizzes and a timed match game; missed cards come back until you get them right</li>
+              <li><strong>Memory Tiles</strong> - a matching game whose difficulty starts from your level</li>
+              <li><strong>Handwriting</strong> - write any character or word and the app checks it, regardless of stroke order or size</li>
               <li><strong>Focus Mode</strong> - spaced repetition for characters due for review</li>
-              <li><strong>Dictionary</strong> - browse and full-text search across the character and word database</li>
-              <li><strong>Community</strong> - leaderboard, XP milestones and forum features</li>
+              <li><strong>Dictionary</strong> - search, radical breakdowns, audio and personal folders</li>
+              <li><strong>Class Mode</strong> - teachers host a class with a short code, assign and add words, and follow progress in a ranked roster or a names-only view</li>
+              <li><strong>Community</strong> - shared stories, tips and a leaderboard</li>
             </ul>
+            <p className="mt-3">
+              Guests can play every game without an account, and their progress moves over when they
+              sign up. Answers from onboarding set each game's starting level and the themes of the AI
+              stories.
+            </p>
           </div>
         ),
       },
@@ -217,10 +230,11 @@ export function RadikalProject({ onBack }: RadikalProjectProps) {
         content: (
           <p>
             The home screen went through several rounds of visual direction - from a warm orange
-            palette, through saturated red and purple gradients, to the cleaner white layout with
-            accent colour that we settled on. Each round tightened the hierarchy between the daily
-            challenge, the Character Lab entry point, and the leaderboard. The gallery below shows
-            that progression in reverse chronological order.
+            palette, through saturated red and purple gradients, to the current layout: a Character
+            of the Day card surrounded by bright, colour-coded cards for each game. Version 2 also
+            set a type system (Inter for text, Nunito for headings, Lora for pinyin), kept every
+            control at least 44px tall and no text below 11px, and added a text-size setting and
+            Reduced Motion support. The screens above show the current app.
           </p>
         ),
       },
@@ -241,7 +255,8 @@ export function RadikalProject({ onBack }: RadikalProjectProps) {
             </p>
             <p className="mt-3">
               The final pricing plan includes a free tier with 3 daily tokens, paid token packs, and
-              institutional licensing at $6 per student for a 6-month term.
+              institutional licensing at $6 per student for a 6-month term. On iOS, token packs are
+              sold through Apple In-App Purchase and verified on the server before tokens are credited.
             </p>
           </div>
         ),
@@ -269,12 +284,10 @@ export function RadikalProject({ onBack }: RadikalProjectProps) {
         content: (
           <div>
             <ul style={{ listStyleType: "disc" }}>
-              <li>Convert the refined Figma UI into React Native components and ship the mobile app</li>
-              <li>Finalise the HSK 1-4 dataset and radical hint library</li>
-              <li>Implement personalised story generation driven by profile attributes (age and interests)</li>
-              <li>Build out the rewards system - streaks, XP, badges - and leaderboard logic</li>
-              <li>Run targeted feedback sessions with Mandarin learners at other institutions, including NYU Shanghai and XJTLU</li>
-              <li>Publish to the App Store and Google Play</li>
+              <li>Finish the classroom study with 36 students in 200-level Chinese courses at DKU's Center for Teaching and Learning, and turn the results into the next release</li>
+              <li>Add server push so the Radikal Daily stays fresh without opening the app</li>
+              <li>Handle App Store refund notifications for token packs</li>
+              <li>Keep extending the hand-checked meanings and themed word sets in the dictionary</li>
             </ul>
           </div>
         ),
@@ -302,6 +315,10 @@ export function RadikalProject({ onBack }: RadikalProjectProps) {
     ],
 
     links: [
+      {
+        label: "radikal.one",
+        url: "https://radikal.one",
+      },
       {
         label: "Interactive Prototype",
         url: "https://dahlia-seven-32363242.figma.site",
@@ -336,13 +353,18 @@ export function RadikalProject({ onBack }: RadikalProjectProps) {
       },
     ],
 
+    screens: [
+      "/images/projects/radikal-app-home.webp",
+      "/images/projects/radikal-app-character.webp",
+      "/images/projects/radikal-app-ai-story.webp",
+      "/images/projects/radikal-app-guess-hanzi.webp",
+      "/images/projects/radikal-app-hanzi-lab.webp",
+      "/images/projects/radikal-app-test-types.webp",
+      "/images/projects/radikal-app-dictionary.webp",
+      "/images/projects/radikal-app-class-mode.webp",
+    ],
     gallery: [
-      "/images/projects/radikal-banner.png",
-      "/images/projects/radikal-ui-1.png",
-      "/images/projects/radikal-ui-2.png",
-      "/images/projects/radikal-ui-3.png",
-      "/images/projects/radikal-ui-4.png",
-      "/images/projects/radikal-poster.png",
+      "/images/projects/radikal-app-store-header.webp",
     ],
   };
 

@@ -42,6 +42,7 @@ export interface ProjectDetailData {
   
   // Gallery Images
   gallery?: string[];
+  screens?: string[]; // phone screenshots, shown in a compact row above the gallery
 }
 
 interface ProjectDetailTemplateProps {
@@ -53,9 +54,9 @@ export function ProjectDetailTemplate({ data, onBack }: ProjectDetailTemplatePro
   const [selectedPdf, setSelectedPdf] = useState<string | null>(null);
 
   return (
-    <div className="min-h-screen bg-white">
-      {/* Back Button */}
-      <div className="sticky top-0 z-50 bg-white border-b border-[#E2E8F0]">
+    <div className="min-h-screen bg-white" style={{ paddingTop: "4rem" }}>
+      {/* Back Button: sticks just below the fixed 4rem navigation bar */}
+      <div className="sticky z-50 bg-white border-b border-[#E2E8F0]" style={{ top: "4rem" }}>
         <div className="max-w-7xl mx-auto px-6 lg:px-12 py-4">
           <button
             onClick={onBack}
@@ -287,6 +288,41 @@ export function ProjectDetailTemplate({ data, onBack }: ProjectDetailTemplatePro
                     {link.icon || <ExternalLink className="w-4 h-4" />}
                     {link.label}
                   </a>
+                ))}
+              </div>
+            </motion.div>
+          )}
+
+          {/* App Screens: tall phone screenshots, several to a row */}
+          {data.screens && data.screens.length > 0 && (
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.65 }}
+              className="mb-12"
+            >
+              <h2 className="text-3xl font-bold text-[#012169] mb-4">App Screens</h2>
+              <div
+                style={{
+                  display: "grid",
+                  gridTemplateColumns: "repeat(auto-fill, minmax(150px, 1fr))",
+                  gap: "1rem",
+                }}
+              >
+                {data.screens.map((image, index) => (
+                  <img
+                    key={image}
+                    src={image}
+                    alt={`${data.title} - Screen ${index + 1}`}
+                    loading="lazy"
+                    style={{
+                      width: "100%",
+                      height: "auto",
+                      borderRadius: "1.25rem",
+                      border: "1px solid #E2E8F0",
+                      boxShadow: "0 8px 24px rgba(15, 23, 42, 0.12)",
+                    }}
+                  />
                 ))}
               </div>
             </motion.div>
