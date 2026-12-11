@@ -8,8 +8,14 @@
     .formatToParts(new Date())
     .reduce<Record<string, string>>((parts, { type, value }) => ({ ...parts, [type]: value }), {});
 
+  const buildDateLabel = `${buildDate.month} ${buildDate.day}, ${buildDate.year}`;
+
   export default defineConfig({
-    plugins: [react()],
+    plugins: [
+      react(),
+      // Stamps the footer's "Last updated" date into index.html at build time.
+      { name: 'build-date', transformIndexHtml: (html: string) => html.replace(/%BUILD_DATE%/g, buildDateLabel) },
+    ],
     define: {
       __BUILD_DATE__: JSON.stringify(`${buildDate.year}, ${buildDate.month} ${buildDate.day}`),
     },
@@ -61,6 +67,13 @@
     build: {
       target: 'esnext',
       outDir: 'build',
+      rollupOptions: {
+        input: {
+          main: path.resolve(__dirname, 'index.html'),
+          blog: path.resolve(__dirname, 'blog/index.html'),
+          'blog-memory-is-personal': path.resolve(__dirname, 'blog/memory-is-personal/index.html'),
+        },
+      },
     },
     server: {
       port: 3000,
